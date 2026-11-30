@@ -1,2 +1,5 @@
-# babu
-Digital visiting card — Babu [cb:1110d9c7-7e89-4f26-87ed-c095d873fac9]
+# Babu — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/babu/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
